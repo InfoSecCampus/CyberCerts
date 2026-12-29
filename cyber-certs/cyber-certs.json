@@ -8102,6 +8102,22 @@
    "topics": [
     "blue"
    ]
+  },
+  {
+   "name": "AISRTP",
+   "full": "AI Systems Red Team Professional (Pwned Labs)",
+   "details": [
+    "$399 (bootcamp and two exam attempts)"
+   ],
+   "url": "https://pwnedlabs.io/bootcamps/aisrtp-bootcamp",
+   "domain": "operations",
+   "level": "intermediate",
+   "added": true,
+   "price_type": "paid",
+   "topics": [
+    "ai",
+    "red"
+   ]
   }
  ]
 }
